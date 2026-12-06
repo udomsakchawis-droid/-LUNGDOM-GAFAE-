@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ลุงดมกาแฟ | กาแฟดี หอมอร่อย ต้องที่นี่</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@500;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f1e6;--surface:#fffdf6;--ink:#2e1c10;--muted:#6d5a4a;--brand:#4a2a14;--leaf:#4f7a2c;--gold:#d9a23e;--line:#ded8c4;--on-brand:#fff6e4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c130c;--surface:#2a1c11;--ink:#f6ead6;--muted:#c4ae96;--brand:#6a3d1e;--leaf:#8fbf5a;--gold:#e8b550;--line:#463121;--on-brand:#fff6e4;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c130c;--surface:#2a1c11;--ink:#f6ead6;--muted:#c4ae96;--brand:#6a3d1e;--leaf:#8fbf5a;--gold:#e8b550;--line:#463121;color-scheme:dark}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Sarabun,"Noto Sans Thai",sans-serif;font-size:17px;line-height:1.7}
+h1,h2,h3{font-family:Mali,"Noto Sans Thai",sans-serif;line-height:1.3;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--brand);color:var(--on-brand);display:flex;justify-content:space-between;align-items:center;padding:10px 5vw;gap:12px}
+nav b{font-family:Mali,sans-serif;font-size:1.25rem}
+nav div{display:flex;gap:18px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:var(--gold)}
+.hero{background:var(--brand);color:var(--on-brand);padding:56px 5vw 72px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem)}
+.hero p{max-width:30em;font-size:1.1rem;opacity:.92}
+.sign{background:#7a4a24;border:4px solid #3a200e;border-radius:10px;padding:26px 22px;transform:rotate(-2.5deg);box-shadow:0 10px 0 #3a200e;text-align:center;max-width:380px;justify-self:center}
+.sign h2{font-size:1.9rem;color:var(--gold)}
+.sign small{display:block;margin-top:8px;font-size:1rem}
+.btn{display:inline-block;background:var(--gold);color:#2e1c10;font-weight:600;text-decoration:none;padding:12px 26px;border-radius:999px;margin-top:10px}
+.btn:hover{background:#f0c260}
+section{padding:64px 5vw;max-width:1100px;margin:0 auto}
+section>h2{font-size:2rem;margin-bottom:6px}
+.lead{color:var(--muted);margin:0 0 26px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.tabs button{font:600 1rem Sarabun,sans-serif;border:2px solid var(--brand);background:transparent;color:var(--ink);padding:8px 20px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--brand);color:var(--on-brand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;text-align:center}
+.item svg{width:84px;height:120px}
+.item h3{font-size:1.1rem;margin:10px 0 4px}
+.price{color:var(--leaf);font-weight:600;font-size:1.15rem}
+.hint{color:var(--muted);font-size:.95rem;margin-top:22px}
+.contact{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:none}
+.contact>*{max-width:1100px;margin-left:auto;margin-right:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{border:2px dashed var(--line);border-radius:16px;padding:18px 20px}
+.card h3{font-size:1.1rem;color:var(--leaf)}
+.card p{margin:6px 0 0}
+footer{text-align:center;padding:28px 5vw;color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}nav div{gap:12px;font-size:.95rem}nav b{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="เมนูหลัก">
+  <b>ลุงดมกาแฟ</b>
+  <div><a href="#home">หน้าแรก</a><a href="#menu">เมนูเครื่องดื่ม</a><a href="#contact">ติดต่อเรา</a></div>
+</nav>
+
+<header class="hero" id="home">
+  <div>
+    <h1>ลุงดมกาแฟ</h1>
+    <p>กาแฟดี หอมอร่อย ต้องที่นี่ ชงสดทุกแก้วโดยลุงดม มีทั้งกาแฟ นมสด ชา และเมนู Signature ให้เลือกดื่มตลอดวัน</p>
+    <a class="btn" href="#menu">ดูเมนูเครื่องดื่ม</a>
+  </div>
+  <div class="sign">
+    <h2>กาแฟดี หอมอร่อย<br>ต้องที่นี่...</h2>
+    <small>สาขาอุดมศักดิ์ • เปิดทุกวัน 08.00–19.00 น.</small>
+  </div>
+</header>
+
+<section id="menu">
+  <h2>เมนูเครื่องดื่ม</h2>
+  <p class="lead">เลือกดูตามประเภท</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="grid" id="grid" role="tabpanel"></div>
+  <p class="hint">ราคาเป็นบาท อาจมีการเปลี่ยนแปลงโดยไม่แจ้งล่วงหน้า</p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>ติดต่อเรา</h2>
+  <p class="lead">แวะมาที่ร้าน หรือทักมาสอบถามได้เลย</p>
+  <div class="cards">
+    <div class="card"><h3>เวลาเปิด–ปิด</h3><p>ทุกวัน 08.00 – 19.00 น.</p></div>
+    <div class="card"><h3>สาขา</h3><p>อุดมศักดิ์<br>(ใส่ที่อยู่ร้านที่นี่)</p></div>
+    <div class="card"><h3>โทรศัพท์</h3><p>0XX-XXX-XXXX</p></div>
+    <div class="card"><h3>LINE / Facebook</h3><p>@ลุงดมกาแฟ (ใส่ชื่อบัญชีจริง)</p></div>
+  </div>
+</section>
+
+<footer>© ลุงดมกาแฟ • กาแฟดี หอมอร่อย ต้องที่นี่</footer>
+
+<script>
+const MENU={
+  "กาแฟ":[["อเมริกาโน",60,"#2a1408","#5a2f14"],["ลาเต้",80,"#e3a468","#f0c590"]],
+  "นมสด":[["นมสดคาราเมล",90,"#b8742f","#f6efe0"],["นมสดช็อคโกเล็ต",90,"#7a3f1c","#5a2a12"]],
+  "ชา":[["ชาเขียวมัชฉะลาเต้",65,"#8fc050","#d5e8b0"],["ชามะนาว",65,"#c8601a","#f2b630"]],
+  "Signature":[["ชาเขียวมัชฉะ",100,"#9ac447","#9ac447"],["เอสเพรสโซ่วินครีมช็อค",120,"#a86a45","#c89470",1],["ม็อคค่าวิปครีม",150,"#5e341d","#7a4a2c",1]]
+};
+function cup(a,b,cream){
+  const id="g"+Math.random().toString(36).slice(2,7);
+  return `<svg viewBox="0 0 84 120" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${b}"/><stop offset="1" stop-color="${a}"/></linearGradient></defs>
+  ${cream?'<path d="M18 30 Q24 8 42 6 Q60 8 66 30Z" fill="#fff4de"/><path d="M26 22 Q42 14 58 22" stroke="#5a2f14" stroke-width="3" fill="none"/>':''}
+  <path d="M14 30H70L64 112Q63 116 59 116H25Q21 116 20 112Z" fill="url(#${id})" stroke="#9b8a76" stroke-opacity=".5"/>
+  <rect x="12" y="26" width="60" height="6" rx="3" fill="#fff" fill-opacity=".55" stroke="#9b8a76" stroke-opacity=".5"/>
+  <rect x="26" y="40" width="12" height="12" rx="2" fill="#fff" fill-opacity=".35"/><rect x="46" y="58" width="12" height="12" rx="2" fill="#fff" fill-opacity=".3"/></svg>`;
+}
+const tabs=document.getElementById("tabs"),grid=document.getElementById("grid");
+function show(cat){
+  [...tabs.children].forEach(b=>b.setAttribute("aria-selected",b.dataset.c===cat));
+  grid.innerHTML=MENU[cat].map(m=>`<div class="item">${cup(m[2],m[3],m[4])}<h3>${m[0]}</h3><div class="price">${m[1]} บาท</div></div>`).join("");
+}
+Object.keys(MENU).forEach((c,i)=>{
+  const b=document.createElement("button");
+  b.textContent=c;b.dataset.c=c;b.setAttribute("role","tab");
+  b.onclick=()=>show(c);tabs.appendChild(b);
+});
+show("กาแฟ");
+</script>
+</body>
+</html>
